@@ -1,0 +1,18 @@
+{
+  "api_key": "sk-vCtKvhUBoamHrsz0colRzbRVOCHmwZXpc378DgqVa5rXg1KC",
+  "delay_between_profiles": 15,
+  "profiles": [
+    {
+      "account_name": "User Account 1",
+      "user_data_dir": "./browser_profiles/account_1",
+      "profile_directory": "Default",
+      "base_prompt": "A 22-year-old Vietnamese man with short black hair, realistic style"
+    },
+    {
+      "account_name": "User Account 2",
+      "user_data_dir": "./browser_profiles/account_2",
+      "profile_directory": "Default",
+      "base_prompt": "A young Vietnamese girl with long hair, realistic style"
+    }
+  ]
+}

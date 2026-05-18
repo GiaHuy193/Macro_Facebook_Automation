@@ -1,0 +1,15 @@
+2026/05/18-15:34:17.217 7df0 Reusing MANIFEST C:\Users\HUY\Desktop\Macro_Facebook\browser_profiles\account_1\Default\EdgeCoupons/coupons_data.db/MANIFEST-000001
+2026/05/18-15:34:17.219 7df0 Recovering log #185
+2026/05/18-15:34:17.220 7df0 Reusing old log C:\Users\HUY\Desktop\Macro_Facebook\browser_profiles\account_1\Default\EdgeCoupons/coupons_data.db/000185.log 
+2026/05/18-15:34:17.363 3108 Level-0 table #189: started
+2026/05/18-15:34:17.368 3108 Level-0 table #189: 682560 bytes OK
+2026/05/18-15:34:17.370 3108 Delete type=0 #185
+2026/05/18-15:34:17.370 3108 Compacting 4@0 + 1@1 files
+2026/05/18-15:34:17.376 3108 Generated table #190@0: 3 keys, 682560 bytes
+2026/05/18-15:34:17.376 3108 Compacted 4@0 + 1@1 files => 682560 bytes
+2026/05/18-15:34:17.377 3108 compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/05/18-15:34:17.379 3108 Delete type=2 #177
+2026/05/18-15:34:17.379 3108 Delete type=2 #180
+2026/05/18-15:34:17.379 3108 Delete type=2 #183
+2026/05/18-15:34:17.379 3108 Delete type=2 #186
+2026/05/18-15:34:17.379 3108 Delete type=2 #189
